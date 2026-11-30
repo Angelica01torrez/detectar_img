@@ -1,0 +1,4 @@
+# Static 8th Wall AR export — no build step; publish the exported files as-is.
+[build]
+  command = ""
+  publish = "detectar_comp"

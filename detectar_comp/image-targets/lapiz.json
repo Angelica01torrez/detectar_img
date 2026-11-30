@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 319,
+    "left": 0,
+    "width": 1441,
+    "height": 1921,
+    "isRotated": false,
+    "originalWidth": 1441,
+    "originalHeight": 2560
+  },
+  "imagePath": "image-targets/lapiz_luminance.jpg",
+  "metadata": null,
+  "name": "lapiz",
+  "resources": {
+    "originalImage": "lapiz_original.jpg",
+    "croppedImage": "lapiz_cropped.jpg",
+    "thumbnailImage": "lapiz_thumbnail.jpg",
+    "luminanceImage": "lapiz_luminance.jpg"
+  },
+  "created": 1796040439346,
+  "updated": 1796040439346
+}
