@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 319,
+    "left": 0,
+    "width": 1441,
+    "height": 1921,
+    "isRotated": false,
+    "originalWidth": 1441,
+    "originalHeight": 2560
+  },
+  "imagePath": "image-targets/engranpadora_luminance.jpg",
+  "metadata": null,
+  "name": "engranpadora",
+  "resources": {
+    "originalImage": "engranpadora_original.jpg",
+    "croppedImage": "engranpadora_cropped.jpg",
+    "thumbnailImage": "engranpadora_thumbnail.jpg",
+    "luminanceImage": "engranpadora_luminance.jpg"
+  },
+  "created": 1796039481024,
+  "updated": 1796039481024
+}

@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 10,
+    "left": 0,
+    "width": 1905,
+    "height": 2540,
+    "isRotated": false,
+    "originalWidth": 1905,
+    "originalHeight": 2560
+  },
+  "imagePath": "image-targets/cuaderno1_luminance.jpg",
+  "metadata": null,
+  "name": "cuaderno1",
+  "resources": {
+    "originalImage": "cuaderno1_original.jpg",
+    "croppedImage": "cuaderno1_cropped.jpg",
+    "thumbnailImage": "cuaderno1_thumbnail.jpg",
+    "luminanceImage": "cuaderno1_luminance.jpg"
+  },
+  "created": 1796039088373,
+  "updated": 1796039088373
+}

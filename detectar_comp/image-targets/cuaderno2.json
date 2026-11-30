@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 78,
+    "left": 0,
+    "width": 1802,
+    "height": 2402,
+    "isRotated": false,
+    "originalWidth": 1802,
+    "originalHeight": 2560
+  },
+  "imagePath": "image-targets/cuaderno2_luminance.jpg",
+  "metadata": null,
+  "name": "cuaderno2",
+  "resources": {
+    "originalImage": "cuaderno2_original.jpg",
+    "croppedImage": "cuaderno2_cropped.jpg",
+    "thumbnailImage": "cuaderno2_thumbnail.jpg",
+    "luminanceImage": "cuaderno2_luminance.jpg"
+  },
+  "created": 1796039078705,
+  "updated": 1796039078705
+}

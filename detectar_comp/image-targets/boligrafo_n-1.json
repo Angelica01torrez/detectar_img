@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 319,
+    "left": 0,
+    "width": 1441,
+    "height": 1921,
+    "isRotated": false,
+    "originalWidth": 1441,
+    "originalHeight": 2560
+  },
+  "imagePath": "image-targets/boligrafo_n-1_luminance.jpg",
+  "metadata": null,
+  "name": "boligrafo_n-1",
+  "resources": {
+    "originalImage": "boligrafo_n-1_original.jpg",
+    "croppedImage": "boligrafo_n-1_cropped.jpg",
+    "thumbnailImage": "boligrafo_n-1_thumbnail.jpg",
+    "luminanceImage": "boligrafo_n-1_luminance.jpg"
+  },
+  "created": 1796040457594,
+  "updated": 1796040457594
+}
